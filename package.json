@@ -73,5 +73,9 @@
     "eslint-plugin-react-hooks": "^2.5.0",
     "prettier": "^2.0.5",
     "react-test-renderer": "^16.13.1"
+  },
+  "resolutions": {
+    "node-forge": "1.4.4",
+    "websocket-driver": "0.8.3"
   }
 }
